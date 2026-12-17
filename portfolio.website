@@ -1,0 +1,1041 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Muhammad Arslan - Frontend Developer Portfolio, AJK Tourism, Vehicle and Weather Projects">
+
+<title>Muhammad Arslan | ARSLAN.DEV</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+ARSLAN<span>.DEV</span>
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#mainNavbar"
+aria-controls="mainNavbar"
+aria-expanded="false"
+aria-label="Toggle navigation">
+
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="mainNavbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link active" href="#home" data-page="home">Home</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#about" data-page="about">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#skills" data-page="skills">Skills</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#services" data-page="services">Services</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#projects" data-page="projects">Projects</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#experience" data-page="experience">Experience</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#education" data-page="education">Education</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#resume" data-page="resume">Resume</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#testimonials" data-page="testimonials">Reviews</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#contact" data-page="contact">Contact</a></li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- ================= 1 HOME ================= -->
+
+<section id="home" class="page hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-7">
+
+<p class="gradient-text fw-semibold">
+WELCOME TO MY PORTFOLIO
+</p>
+
+<h1>
+Hello, I'm
+<span class="gradient-text">Muhammad Arslan</span>
+</h1>
+
+<h3 class="mt-3 mb-4">
+Frontend Developer
+</h3>
+
+<p>
+I create beautiful, responsive and user-friendly websites.
+I specialize in modern web technologies, creative interfaces
+and professional digital solutions.
+Let's build something amazing together!
+</p>
+
+<div class="mt-4">
+
+<a href="#projects" class="btn-main me-2 mb-2">
+Explore Projects <i class="bi bi-arrow-right"></i>
+</a>
+
+<a href="#contact" class="btn-outline-custom mb-2">
+Hire Me
+</a>
+
+</div>
+
+<div class="social-links mt-4">
+
+<a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+<i class="bi bi-github"></i>
+</a>
+
+<a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+<i class="bi bi-linkedin"></i>
+</a>
+
+<a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="mailto:muhammadarslan76932@gmail.com" aria-label="Email">
+<i class="bi bi-envelope"></i>
+</a>
+
+</div>
+
+</div>
+<div class="col-lg-5 text-center">
+
+    <div class="profile-image-wrapper">
+<img
+    src="image.jpg"
+    class="hero-image"
+    alt="Muhammad Arslan Profile"
+>
+
+    </div>
+
+</div>
+
+<div class="row g-3 mt-5">
+
+<div class="col-6 col-md-3">
+<div class="stat-box">
+<h2 class="counter" data-count="4">0</h2>
+<p>Featured Projects</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="stat-box">
+<h2 class="counter" data-count="5">0</h2>
+<p>Core Technologies</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="stat-box">
+<h2 class="counter" data-count="10">0</h2>
+<p>Portfolio Sections</p>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="stat-box">
+<h2 class="counter" data-count="100">0</h2>
+<p>Creative Ideas</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= 2 ABOUT ================= -->
+
+<section id="about" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>About <span class="gradient-text">Me</span></h2>
+<div class="small-line"></div>
+<p>Get to know more about me and my journey.</p>
+</div>
+
+<div class="row align-items-center g-4">
+
+<div class="col-lg-4  reveal">
+
+<img
+src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" 
+class="img-fluid rounded-4"
+alt="Web development workspace">
+
+</div>
+
+<div class="col-lg-8 reveal">
+
+<h3>Passionate Frontend Developer</h3>
+
+<p class="description mt-3">
+I'm Muhammad Arslan, a creative and dedicated frontend developer
+interested in building modern digital experiences.
+I enjoy transforming ideas into responsive websites with
+attractive designs, smooth animations and user-friendly interfaces.
+</p>
+
+<div class="profile-box mt-4">
+
+<div class="info-item"><strong>Name:</strong> Muhammad Arslan</div>
+
+<div class="info-item"><strong>Profession:</strong> Frontend Developer</div>
+
+<div class="info-item"><strong>Email:</strong> muhammadarslan76932@gmail.com</div>
+
+<div class="info-item"><strong>Phone:</strong> 03485400726</div>
+
+<div class="info-item"><strong>Location:</strong> Azad Jammu and Kashmir</div>
+
+<div class="info-item"><strong>Availability:</strong> Open to Opportunities</div>
+
+</div>
+
+<a href="#resume" class="btn-main mt-4">
+View My Resume
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= 3 SKILLS ================= -->
+
+<section id="skills" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>My <span class="gradient-text">Skills</span></h2>
+<div class="small-line"></div>
+<p>Technologies and tools I work with.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-6 reveal">
+<div class="custom-card">
+
+<h4 class="mb-4">Frontend Development</h4>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>HTML5</span><span>95%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="95%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>CSS3</span><span>90%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="90%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>Bootstrap 5</span><span>90%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="90%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>JavaScript</span><span>85%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="85%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>jQuery</span><span>80%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="80%"></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="col-lg-6 reveal">
+<div class="custom-card">
+
+<h4 class="mb-4">Other Technologies</h4>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>React.js</span><span>75%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="75%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>PHP</span><span>70%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="70%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>MySQL</span><span>75%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="75%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>Git & GitHub</span><span>85%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="85%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="d-flex justify-content-between mb-2">
+<span>Responsive Design</span><span>90%</span>
+</div>
+<div class="progress">
+<div class="progress-bar" data-width="90%"></div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= 4 SERVICES ================= -->
+
+<section id="services" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>My <span class="gradient-text">Services</span></h2>
+<div class="small-line"></div>
+<p>Professional digital solutions.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-code-slash"></i></div>
+<h4>Web Development</h4>
+<p>Modern, responsive and high-performance websites using modern technologies.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-palette"></i></div>
+<h4>UI/UX Design</h4>
+<p>Creative and attractive interfaces with excellent user experiences.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-phone"></i></div>
+<h4>Responsive Design</h4>
+<p>Websites that adapt beautifully to phones, tablets and desktop screens.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-cloud-sun"></i></div>
+<h4>Weather Applications</h4>
+<p>Weather interfaces with live conditions, search and forecast information.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-map"></i></div>
+<h4>Tourism Websites</h4>
+<p>Beautiful tourism websites featuring destinations, galleries and travel information.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-tools"></i></div>
+<h4>Website Maintenance</h4>
+<p>Website updates, bug fixing and performance improvements.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= 5 PROJECTS ================= -->
+<section id="projects" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>My <span class="gradient-text">Projects</span></h2>
+<div class="small-line"></div>
+<p>Explore my web development projects and creative ideas.</p>
+</div>
+
+<div class="text-center mb-4">
+
+<button class="filter-btn active" data-filter="all">All Projects</button>
+
+<button class="filter-btn" data-filter="vehicle">Vehicles</button>
+
+<button class="filter-btn" data-filter="tourism">Tourism</button>
+
+<button class="filter-btn" data-filter="weather">Weather</button>
+
+<button class="filter-btn" data-filter="mobile">Mobile</button>
+
+</div>
+
+<div class="row g-4" id="projectList">
+
+<div class="col-md-6 col-lg-6 project-item reveal" data-category="vehicle">
+<div class="custom-card">
+
+<img
+class="project-img"
+src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=85"
+alt="Vehicle website">
+
+<span class="project-category">AUTOMOTIVE WEBSITE</span>
+
+<h4>Vehicle Management Website</h4>
+
+<p>
+A modern vehicle website featuring car listings,
+vehicle images, specifications, prices and search filters.
+</p>
+
+<div class="mb-3">
+<span class="badge bg-secondary">HTML</span>
+<span class="badge bg-secondary">CSS</span>
+<span class="badge bg-secondary">Bootstrap</span>
+<span class="badge bg-secondary">JavaScript</span>
+</div>
+<span class="project-link">vehicles website project</span>
+
+
+
+</div>
+</div>
+
+<div class="col-md-6 col-lg-6 project-item reveal" data-category="tourism">
+<div class="custom-card">
+
+<img
+class="project-img"
+<!-- src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800a" -->
+
+<span class="project-category">TOURISM WEBSITE</span>
+
+<h4>Explore Azad Jammu & Kashmir</h4>
+
+<p>
+A tourism platform showcasing Neelum Valley, Arang Kel,
+Ratti Gali Lake, Pir Chinasi, Banjosa Lake and other destinations.
+</p>
+
+<div class="mb-3">
+<span class="badge bg-secondary">HTML</span>
+<span class="badge bg-secondary">Bootstrap</span>
+<span class="badge bg-secondary">JavaScript</span>
+<span class="badge bg-secondary">jQuery</span>
+</div>
+
+<span class="project-link">AJK Tourism Project</span>
+
+</div>
+</div>
+
+
+
+
+<div class="col-md-6 col-lg-6 project-item reveal" data-category="weather">
+    <div class="custom-card">
+
+        <img
+            class="project-img"
+            src="https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=800&q=85"
+            alt="Weather Website"
+            loading="lazy"
+        >
+
+        <span class="project-category">WEATHER APPLICATION</span>
+
+        <h4>Live Weather Website</h4>
+
+        <p>
+            An interactive weather website displaying current
+            temperature, humidity, wind speed, weather conditions
+            and forecasts using a weather API.
+        </p>
+
+        <div class="mb-3">
+            <span class="badge bg-secondary">HTML</span>
+            <span class="badge bg-secondary">CSS</span>
+            <span class="badge bg-secondary">JavaScript</span>
+            <span class="badge bg-secondary">Weather API</span>
+        </div>
+
+        <span class="project-link">Weather Project</span>
+
+    </div>
+</div>
+
+
+<div class="col-md-6 col-lg-6 project-item reveal" data-category="mobile">
+    <div class="custom-card">
+
+        <img
+            class="project-img"
+            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=85"
+            alt="Professional Mobile Website Project"
+            loading="lazy"
+        >
+
+        <span class="project-category">MOBILE WEBSITE</span>
+
+        <h4>Responsive Mobile Website</h4>
+
+        <p>
+            A modern mobile-friendly website with responsive
+            layouts, interactive navigation, attractive sections
+            and touch-friendly controls.
+        </p>
+
+        <div class="mb-3">
+            <span class="badge bg-secondary">Bootstrap</span>
+            <span class="badge bg-secondary">JavaScript</span>
+            <span class="badge bg-secondary">jQuery</span>
+        </div>
+
+        <span class="project-link">Mobile Project</span>
+
+    </div>
+</div>
+
+</section>
+
+
+
+<!-- ================= 6 EXPERIENCE ================= -->
+
+<section id="experience" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Work <span class="gradient-text">Experience</span></h2>
+<div class="small-line"></div>
+<p>My professional journey and development experience.</p>
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8 reveal">
+
+<div class="timeline">
+
+<div class="timeline-item">
+<small>Current</small>
+<h4>Frontend Development</h4>
+<h6 class="gradient-text">Personal Projects</h6>
+<p>
+Developing responsive websites, weather applications,
+tourism platforms and interactive web interfaces.
+</p>
+</div>
+
+<div class="timeline-item">
+<small>Learning & Practice</small>
+<h4>Web Development Practice</h4>
+<h6 class="gradient-text">Frontend Technologies</h6>
+<p>
+Working with HTML, CSS, Bootstrap, JavaScript,
+jQuery and responsive design techniques.
+</p>
+</div>
+
+<div class="timeline-item">
+<small>Professional Growth</small>
+<h4>Continuous Learning</h4>
+<h6 class="gradient-text">Web Development</h6>
+<p>
+Improving coding skills and learning modern
+development tools and technologies.
+</p>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= 7 EDUCATION ================= -->
+
+<section id="education" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>My <span class="gradient-text">Education</span></h2>
+<div class="small-line"></div>
+<p>Academic background and professional learning.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-mortarboard"></i></div>
+<h4>Academic Education</h4>
+<p>Matric,FSc with ICS,BS .</p>
+</div>
+</div>
+
+<div class="col-md-6 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-book"></i></div>
+<h4>Intermediate Education</h4>
+<p> FSC with ICS from Cadet College Palandri 2026</p>
+</div>
+</div>
+
+<div class="col-md-6 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-award"></i></div>
+<h4>Web Development Course</h4>
+<p>programmerslab, Rawalpindi</p>
+</div>
+</div>
+
+<div class="col-md-6 reveal">
+<div class="custom-card">
+<div class="icon-box"><i class="bi bi-patch-check"></i></div>
+<h4>Technical Certifications</h4>
+<p>Web development , E-commerce, Vedio-editting.</p>
+</div> 
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= 8 RESUME ================= -->
+
+<section id="resume" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>My <span class="gradient-text">Resume</span></h2>
+<div class="small-line"></div>
+<p>Professional profile and career information.</p>
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-9 reveal">
+
+<div class="profile-box">
+
+<div class="text-center mb-4">
+
+<h2 class="gradient-text">Muhammad Arslan</h2>
+
+<h5>Frontend Developer</h5>
+
+<p class="description">
+muhammadarslan76932@gmail.com
+</p>
+
+<p class="description">
+03485400726 | Azad Jammu and Kashmir
+</p>
+
+</div>
+
+<hr class="border-secondary">
+
+<h4 class="mb-3">Professional Summary</h4>
+
+<p class="description">
+Creative and motivated frontend developer interested
+in building modern, responsive and user-friendly
+web applications using modern web technologies.
+</p>
+
+<h4 class="mb-3 mt-4">Technical Skills</h4>
+
+<p class="description">
+HTML5, CSS3, Bootstrap 5, JavaScript, jQuery, Dom
+,Responsive Web Design and React.js.
+</p>
+
+<h4 class="mb-3 mt-4">Featured Projects</h4>
+
+<p class="description">
+Vehicle Management Website, AJK Tourism Website,
+Live Weather Website and Mobile Website.
+</p>
+
+<h4 class="mb-3 mt-4">Education</h4>
+
+<p class="description">
+matric,FSc with ICS,BS from Cadet College Palandri 2026.    
+</p>
+
+<div class="text-center mt-4">
+
+<button class="btn-main" onclick="downloadResume()">
+<i class="resume.jpg"></i>
+Download Resume
+</button>
+
+<p class="description mt-2">
+Downloads a text-format resume. </p>
+
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= 9 TESTIMONIALS ================= -->
+
+<section id="testimonials" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Client <span class="gradient-text">Reviews</span></h2>
+<div class="small-line"></div>
+<p>Feedback and testimonials.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="review-stars mb-3">★★★★★</div>
+<p>
+"Professional work, creative ideas and a clean website design."
+</p>
+<h5>Sample Client Review</h5>
+<small class="gradient-text">Website Development</small>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="review-stars mb-3">★★★★★</div>
+<p>
+"Excellent responsive layout and smooth user experience."
+</p>
+<h5>Sample Client Review</h5>
+<small class="gradient-text">Frontend Development</small>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 reveal">
+<div class="custom-card">
+<div class="review-stars mb-3">★★★★★</div>
+<p>
+"Creative website presentation and professional interface."
+</p>
+<h5>Sample Client Review</h5>
+<small class="gradient-text">Web Design</small>
+</div>
+</div>
+
+</div>
+
+<p class="description text-center mt-4">
+These are sample testimonials. Replace them with genuine client reviews before publishing.
+</p>
+
+</div>
+</section>
+
+
+<!-- ================= 10 CONTACT ================= -->
+
+<section id="contact" class="page">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Contact <span class="gradient-text">Me</span></h2>
+<div class="small-line"></div>
+<p>Have a project in mind? Let's work together!</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-5 reveal">
+
+<div class="custom-card">
+
+<h4 class="mb-4">Get In Touch</h4>
+
+<div class="d-flex gap-3 mb-4">
+
+<div class="icon-box">
+<i class="bi bi-envelope"></i>
+</div>
+
+<div class="contact-info">
+<h6>Email</h6>
+<p>
+<a class="gradient-text" href="mailto:muhammadarslan76932@gmail.com">
+muhammadarslan76932@gmail.com
+</a>
+</p>
+</div>
+
+</div>
+
+<div class="d-flex gap-3 mb-4">
+
+<div class="icon-box">
+<i class="bi bi-telephone"></i>
+</div>
+
+<div class="contact-info">
+<h6>Phone</h6>
+<p>
+<a class="gradient-text" href="tel:03485400726">
+03485400726
+</a>
+</p>
+</div>
+
+</div>
+
+<div class="d-flex gap-3 mb-4">
+
+<div class="icon-box">
+<i class="bi bi-geo-alt"></i>
+</div>
+
+<div>
+<h6>Location</h6>
+<p class="description">Azad Jammu and Kashmir</p>
+</div>
+
+</div>
+
+<div class="social-links mt-3">
+
+<a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+<i class="bi bi-github"></i>
+</a>
+
+<a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+<i class="bi bi-linkedin"></i>
+</a>
+
+<a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="mailto:muhammadarslan76932@gmail.com" aria-label="Email">
+<i class="bi bi-envelope"></i>
+</a>
+
+</div>
+
+</div>
+</div>
+
+<div class="col-lg-7 reveal">
+
+<div class="custom-card">
+
+<h4 class="mb-4">Send Me a Message</h4>
+
+<form id="contactForm">
+
+<label for="name" class="form-label">Your Name</label>
+
+<input
+type="text"
+class="form-control contact-input mb-3"
+id="name"
+placeholder="Enter your name"
+required
+maxlength="100">
+
+<label for="email" class="form-label">Your Email</label>
+
+<input
+type="email"
+class="form-control contact-input mb-3"
+id="email"
+placeholder="Enter your email"
+required
+maxlength="150">
+
+<label for="subject" class="form-label">Subject</label>
+
+<input
+type="text"
+class="form-control contact-input mb-3"
+id="subject"
+placeholder="Enter subject"
+required
+maxlength="150">
+
+<label for="message" class="form-label">Your Message</label>
+
+<textarea
+class="form-control contact-input mb-3"
+id="message"
+rows="5"
+placeholder="Write your message..."
+required
+maxlength="3000"></textarea>
+
+<button class="btn-main w-100" type="submit">
+Send Message <i class="bi bi-send ms-2"></i>
+</button>
+
+</form>
+
+<div id="formMessage" class="mt-3" aria-live="polite"></div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container">
+
+<div class="row align-items-center text-center text-md-start">
+
+<div class="col-md-6">
+
+<h4 class="fw-bold">
+ARSLAN<span class="gradient-text">.DEV</span>
+</h4>
+
+<p>Creating modern digital experiences with creativity and passion.</p>
+
+</div>
+
+<div class="col-md-6 text-md-end mt-3 mt-md-0">
+
+<p>© <span id="currentYear"></span> Muhammad Arslan. All Rights Reserved.</p>
+
+
+
+</div>
+
+</div>
+</div>
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+<i class="bi bi-arrow-up"></i>
+</button>
+
+
+<!-- JAVASCRIPT LIBRARIES -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<script src="index.js"></script>
+</body>
+</html>
